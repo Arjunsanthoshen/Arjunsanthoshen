@@ -119,6 +119,9 @@ A web platform focused on identifying potentially **AI-generated and manipulated
 
 ### 🌾 [Agro Smart](https://github.com/Arjunsanthoshen/Agro-Smart)
 
+🔗 [Live Demo ↗](https://agrosmart-liard.vercel.app/)
+  🌐 <strong>Live Demo:</strong> <a href="https://agrosmart-liard.vercel.app/">AgroSmart</a>
+
 A smart agriculture platform combining plant disease detection, agricultural news, and weather information.
 
 **Tech:** React · React Router · Node.js · Express · Axios · Multer
